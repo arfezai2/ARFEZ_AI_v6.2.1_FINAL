@@ -274,13 +274,3 @@ Ancak mevcut durumda **“dokümanda yazıyor” ile “tek anlamlı, doğru ve 
 Bu rapor yeni eşikleri onaylamaz, canlı işlem izni vermez ve yazılımın çalıştığını iddia etmez.
 
 ---
-
-## 8. Kaynak raporlar
-
-- [CHADGPT_TEKNIK.md](CHADGPT_TEKNIK.md)
-- [CLOUD_TEKNIK.md](CLOUD_TEKNIK.md)
-- [GEMINI_TEKNIK.md](GEMINI_TEKNIK.md)
-- [GOOGLE_TEKNIK.md](GOOGLE_TEKNIK.md)
-- [GROK_TEKNIK_.md](GROK_TEKNIK_.md)
-- [ZAI_TEKNIK.md](ZAI_TEKNIK.md)
-- [QWEN_TEKNIK.md](QWEN_TEKNIK.md)
